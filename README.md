@@ -2,18 +2,23 @@
 
 This project includes a qiskit function that takes one input:
 an integer $d$ and outputs a quantum circuit $\mathrm{QCalc}$
-on $3d + 1$ qubits that implements the following:
+on $3d + 1$ such that:
 $$
     \mathrm{QCalc} |x\rangle_d |y\rangle_d |z\rangle_1 |
-0\rangle_d = \begin{cases}
-    |x\rangle_d |y\rangle_d |z\rangle_1 |x + y \mod 2^d \rangle_d,
-&\text{if $z = 0$,}\\
-    |x\rangle_d |y\rangle_d |z\rangle_1 |x \cdot y \mod 2^d \rangle_d,
-&\text{if $z = 1$}
-\end{cases}
+0\rangle_d
 $$
+is equal to
+$$
+    |x\rangle_d |y\rangle_d |z\rangle_1 |x + y \mod 2^d \rangle_d
+$$
+if $z = 0$ and 
+$$
+|x\rangle_d |y\rangle_d |z\rangle_1 |x \cdot y \mod 2^d \rangle_d
+$$
+if $z = 1$.
 
 Use the `interactive_run` function as follows
+
 ![img.png](img.png)
 
 ## Complexity
